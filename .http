@@ -1,0 +1,54 @@
+### ======================
+###  CREATE A PLANT
+### ======================
+POST http://localhost:3000/plant
+Content-Type: application/json
+
+{
+  "name": "Sweet Basil",
+  "scientificName": "Ocimum basilicum",
+  "family": "Asparagaceae",
+  "height": 90,
+  "width": 30,
+  "waterNeeds": "low",
+  "sunlight": "partial shade",
+  "soilType": "well-draining",
+  "isIndoor": true,
+  "isEdible": false,
+  "isToxic": true,
+  "flowering": false
+}
+
+###
+
+### ======================
+###  GET ALL PLANTS
+### ======================
+GET http://localhost:3000/plants
+
+###
+
+### ======================
+###  GET ONE PLANT BY ID
+### ======================
+GET http://localhost:3000/plant/6ae06d3557c4e24ed63d514b
+
+###
+
+### ======================
+###  UPDATE A PLANT
+### ======================
+PUT http://localhost:3000/plant/6ae06d3557c4e24ed63d514b
+Content-Type: application/json
+
+{
+  "name": "Serpent Plant"
+}
+
+###
+
+### ======================
+###  DELETE A PLANT
+### ======================
+DELETE http://localhost:3000/plant/6afc379990ed8a8b8ec09df7
+
